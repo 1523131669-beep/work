@@ -15,3 +15,7 @@
 git clone https://github.com/1523131669-beep/work.git
 cd work
 ```
+
+## 提交规范
+
+每次改动文件后直接提交并推送到 `main` 分支，提交消息根据实际改动内容自动生成，说明本次改了什么。
